@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"name": "Ecommerce-Next.js-strapi-full stack",
+			"path": "../../../../.."
+		},
+		{
+			"name": "strapi",
+			"path": "../../../../../../strapi"
+		},
+		{
+			"name": "backend",
+			"path": "../../../../../../ecommerce-next.js-strapi-main/ecommerce/backend"
+		}
+	],
+	"settings": {}
+}

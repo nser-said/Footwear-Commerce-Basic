@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"path": "../../../.."
+		},
+		{
+			"path": "../../../../../ecommerce-next.js-strapi-main"
+		}
+	],
+	"settings": {
+		"Codegeex.GenerationPreference": "automatic",
+		"Codegeex.SidebarUI.LanguagePreference": "English",
+		"Codegeex.RepoIndex": true
+	}
+}
